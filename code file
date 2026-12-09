@@ -54,15 +54,35 @@ public class EscapeRoom
     boolean play = true;
     while (play)
     {
+      if (input.equals("right") || input.equals("r"))
+      {
+        px = m;
+        py = 0;
+        score = score + game.movePlayer(px,py);
+        score = score + 1;
+      }
+      else if (input.equals("left") || input.equals("l"))
+      {
+        px = -m;
+        py = 0;
+        score = score + game.movePlayer(px, py);
+        score = score + 1;
+      }
+      else if (input.equals("up") || input.equals("u"))
+      {
+        px = 0;
+        py = -m;
+        score = score + game.movePlayer(px, py);
+        score = score + 1;
+      }
+      else if (input.equals("down") || input.equals("d"))
+      {
+        px = 0;
+        py = m;
+        score = score + game.movePlayer(px, py);
+        score = score + 1;
+      }
 
-      // get user command and validate
-      System.out.print("Enter command:");
-      String input = UserInput.getValidInput(validCommands);
-
-	    /* process user commands*/
-    
-      /* uncomment when user quits */
-      // play = false;
     }
 
     score += game.endGame();
