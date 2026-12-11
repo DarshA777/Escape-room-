@@ -82,6 +82,39 @@ public class EscapeRoom
         score = score + game.movePlayer(px, py);
         score = score + 1;
       }
+      else if (input.equals("jump") || input.equals("jr"))
+      {
+        px = 2 * m;
+        py = 0;
+        score += game.movePlayer(px, py);
+        score++;
+      }
+      else if (input.equals("jumpleft") || input.equals("jl"))
+      {
+        px = -2 * m;
+        py = 0;
+        score += game.movePlayer(px, py);
+        score++;
+      }
+      else if (input.equals("jumpup") || input.equals("ju"))
+      {
+        px = 0;
+        py = -2 * m;
+        score += game.movePlayer(px, py);
+        score++;
+      }
+      else if (input.equals("jumpdown") || input.equals("jd"))
+      {
+        px = 0;
+        py = 2 * m;
+        score += game.movePlayer(px, py);
+        score++;
+      }
+      else if (input.equals("pickup") || input.equals("p"))
+      {
+        score += game.pickupPrize();
+      }
+
 
     }
 
