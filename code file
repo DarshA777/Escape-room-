@@ -50,7 +50,7 @@ public class EscapeRoom
     "jump", "jr", "jumpleft", "jl", "jumpup", "ju", "jumpdown", "jd",
     "pickup", "p", "quit", "q", "replay", "help", "?"};
   
-    // set up game
+    // Arjun did the basic movements such as the right left up and down. 
     boolean play = true;
     while (play)
     {
@@ -82,6 +82,7 @@ public class EscapeRoom
         score = score + game.movePlayer(px, py);
         score = score + 1;
       }
+// Darsh Did the two step jump up and coin pick up
       else if (input.equals("jump") || input.equals("jr"))
       {
         px = 2 * m;
