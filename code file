@@ -110,11 +110,29 @@ public class EscapeRoom
         py = 2 * m;
         score = score + game.movePlayer(px,py);
         score = score + 1;
+//Arjun: Checks and springs traps(uses compoud Boolen &&)
       }
       else if (input.equals("pickup") || input.equals("p"))
       {
         score = score + game.pickupPrize();
       }
+      else if(imput.equals("spring") || input.equals("s"))
+      {
+        if (game.isTrap(0, 0) && play)
+        {
+          score += game.springTrap(0, 0);
+        }
+        else
+        {
+          Score += game.springTrap(0, 0)
+        }
+      }
+// Arjun: Help menu, also displays valid commands with no score change)
+        else if (imput.equals("help") || input.equals("?"))
+        {
+          System.out.println("Commands: right(r), left(1), up(u), down(d), jump(jr), jumpleft(jl), jumput(ju), jumpdown(jd), pickup(p), spring(s), 
+replay, quit(q), help(?)");
+        }
 
 
     }
