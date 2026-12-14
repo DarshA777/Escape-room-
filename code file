@@ -133,14 +133,50 @@ public class EscapeRoom
           System.out.println("Commands: right(r), left(1), up(u), down(d), jump(jr), jumpleft(jl), jumput(ju), jumpdown(jd), pickup(p), spring(s), 
 replay, quit(q), help(?)");
         }
+// Darsh Replay
+      else if (input.equals("replay"))
+      {
+        System.out.println("score " + score);
+        System.out.println("steps " + game.getSteps());
+        score = score + game.replay();
+        score = 0;
+      }
+
+
+      // Darsh Quit game
+      else if (input.equals("quit") || input.equals("q"))
+      {
+        play = false;
+      }
+
+
+      // Darsh Invalid input
+      else
+      {
+        System.out.println("Invalid command -5 points.");
+        score = score - 5;
+      }
+
+
+      System.out.println("Current score " + score);
+    }
+
+
+    score = score + game.endGame();
+
+
+    System.out.println("score = " + score);
+    System.out.println("steps = " + game.getSteps());
+  }
+}
 
 
     }
 
     score += game.endGame();
 
-    System.out.println("score=" + score);
-    System.out.println("steps=" + game.getSteps());
+    System.out.println("score = " + score);
+    System.out.println("steps = " + game.getSteps());
   }
 }
 
