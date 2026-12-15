@@ -15,3 +15,5 @@ Created replay(prints the player's score and steps before reseting), quit(endGam
 
 5: Video presentation/demo(Both on 12/15/2026)
 Ran a recorded walkthrough video with both of us explaining different sections of the code.
+
+Video recording: https://drive.google.com/file/d/1OkruMmDT3CebfomU1BYrt_54Rpi6j8vQ/view?usp=sharing
